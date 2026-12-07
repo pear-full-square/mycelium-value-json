@@ -12,5 +12,7 @@
     "brittle": "4.5.0"
   },
   "status": "active",
-  "pending": []
+  "pending": [
+    "Folded into mycelium-value, the one module of the simple value transformations, as the packages using it are next built."
+  ]
 }

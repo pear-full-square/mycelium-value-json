@@ -13,6 +13,6 @@
   },
   "status": "active",
   "pending": [
-    "Folded into mycelium-value, the one module of the simple value transformations, as the packages using it are next built."
+    "Folded into mycelium-value."
   ]
 }

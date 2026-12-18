@@ -1,5 +1,5 @@
 import test from 'brittle'
-import * as json from '../index.js'
+import * as json from '../../index.js'
 
 test('a value to bytes and back', (t) => {
   const v = { to: '/level/main', body: { n: 1, s: 'é', list: [true, null] } }
